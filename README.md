@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0070-climbing-stairs) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0032-longest-valid-parentheses) |
+| [0062-unique-paths](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0198-house-robber) |
@@ -378,4 +380,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0766-toeplitz-matrix](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0766-toeplitz-matrix) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
