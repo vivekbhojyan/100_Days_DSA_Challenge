@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0035-search-insert-position) |
 | [0063-unique-paths-ii](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0066-plus-one) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0084-largest-rectangle-in-histogram) |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0032-longest-valid-parentheses) |
 | [0062-unique-paths](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0072-edit-distance) |
 | [0097-interleaving-string](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0097-interleaving-string) |
@@ -392,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0064-minimum-path-sum) |
 | [0766-toeplitz-matrix](https://github.com/vivekbhojyan/100_Days_DSA_Challenge/tree/master/0766-toeplitz-matrix) |
 ## Combinatorics
 |  |
